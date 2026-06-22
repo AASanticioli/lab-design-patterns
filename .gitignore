@@ -1,0 +1,17 @@
+# Arquivos compilados e diretórios de build
+target/
+build/
+bin/
+*.class
+
+# Arquivos de IDE (IntelliJ, Eclipse, VS Code)
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
